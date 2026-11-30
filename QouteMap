@@ -1,4 +1,5 @@
+git init
+git add .
+git commit -m "Add project ZIP"
 git remote add origin https://github.com/jetneko33/QouteMap.git
-git fetch origin
-git rebase origin/main        # may stop on a README.md conflict, see below
 git push -u origin main
