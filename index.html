@@ -48,7 +48,7 @@ body{background:var(--sea);color:var(--ink);font:400 1rem/1.5 Figtree,system-ui,
 /* slide pop-up */
 #pop{position:fixed;z-index:4;left:50%;top:50%;width:min(880px,92vw);padding:12px;border-radius:26px;transform:translate(-50%,-46%) scale(.94);opacity:0;pointer-events:none;transition:opacity .4s ease,transform .55s cubic-bezier(.3,1.3,.5,1)}
 #pop.open{opacity:1;transform:translate(-50%,-50%) scale(1);pointer-events:auto}
-#pop.full{left:0;top:0;width:200vw;height:200vh;max-width:none;padding:0;border-radius:0;transform:none}
+#pop.full{left:0;top:0;width:300vw;height:300vh;max-width:none;padding:0;border-radius:0;transform:none}
 #pop.full.open{transform:none}
 #pop.full .frame{width:200%;height:200%;aspect-ratio:auto;border-radius:0}
 #pop.full img{object-fit:contain;background:#fff}
@@ -56,7 +56,7 @@ body{background:var(--sea);color:var(--ink);font:400 1rem/1.5 Figtree,system-ui,
 #pop.full .cap span{color:#e8eef3}
 #pop.full .x{background:rgba(255,255,255,.85)}
 #pop .frame{position:relative;border-radius:16px;overflow:hidden;background:#fff;aspect-ratio:16/9}
-#pop img{display:block;width:200%;height:200%;object-fit:contain;background:#fff}
+#pop img{display:block;width:100%;height:100%;object-fit:contain;background:#fff}
 #pop .cap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 6px 2px;font-weight:700}
 #pop .cap span{color:var(--mut);font-weight:600;font-size:.9rem}
 #pop .x{position:absolute;right:20px;top:20px;width:34px;height:34px;border-radius:50%;border:0;background:var(--glass);box-shadow:var(--gs);color:var(--ink);font-size:1.2rem;cursor:pointer;display:grid;place-items:center}
