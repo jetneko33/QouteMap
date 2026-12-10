@@ -5,7 +5,7 @@ A static site: the QuoteMap map is the background, each of the 32 pitch slides h
 ## Files
 - `index.html`: the whole deck (HTML, CSS and JavaScript in one file)
 - `bg.jpg`: the map background
-- `slides/s-01.jpg` to `slides/s-32.jpg`: the slides, rendered from the original PPTX
+- `s-01.jpg` to `s-32.jpg`: the slides, rendered from the original PPTX
 - `vercel.json`: Vercel config (static, no build step)
 
 ## Run locally
